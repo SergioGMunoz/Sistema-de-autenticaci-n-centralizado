@@ -19,7 +19,7 @@
 
 ## 🔑 Backend - API REST
 
-👉 **[Ver documentación API completa](BackEnd/README.md)**
+👉 **[Ver documentación API completa](BackEnd/README_BACKEND.md)**
 
 - **Autenticación robusta** Laravel Sanctum (tokens)
 - **Control de acceso basado en roles** (RBAC) Spatie Permission
@@ -49,7 +49,7 @@
 ---
 
 ## 🎨 Frontend - Portal de Usuario
-👉 **[Ver documentación frontend](FrontEnd/README.md)**
+👉 **[Ver documentación frontend](FrontEnd/README_FRONTEND.md)**
 
 <table>
   <tr>
