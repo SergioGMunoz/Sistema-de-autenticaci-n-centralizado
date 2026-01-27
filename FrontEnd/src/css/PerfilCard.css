@@ -1,0 +1,46 @@
+
+    .tarjetaStyle {
+        display: flex;
+        justify-content: space-between; 
+        align-items: center;
+        background-color: white;
+        padding: 20px 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        width: 100%;
+        max-width: 350px; 
+    }
+    
+    .infoStyle {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+    }
+    
+    .nombreStyle{
+        font-size: 1.25em;
+        font-weight: 700;
+        margin: 0;
+        color: #1e1e1e;
+    }
+    
+    .emailStyle {
+        font-size: 0.9em;
+        color: #888;
+        margin: 0;
+    }
+
+    .botonEditarStyle{
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 1.2em;
+        color: #1e1e1e;
+        transition: color 0.2s;
+        padding: 8px;
+        border-radius: 50%;
+        &:hover {
+            color: #007bff;
+            background-color: #f0f8ff;
+        }
+    }

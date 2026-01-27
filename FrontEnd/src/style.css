@@ -1,0 +1,138 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
+
+/* Liter - Text */
+@font-face {
+  font-family: "Liter";
+  src: url("./assets/fonts/Liter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Light Mode Colors */
+  --color-light-primary: #dce3ee;
+  --color-light-secondary: #fafafa;
+  --color-light-accent: #007dff;
+  --color-light-text: #000d1b;
+  --color-light-text-secondary: #9e9ea2;
+  --color-light-warning: #edb934;
+  --color-light-error: #8f171b;
+
+  /* Dark Mode Colors */
+  --color-dark-primary: #0c1634;
+  --color-dark-secondary: #243c80;
+  --color-dark-accent: #007dff;
+  --color-dark-text: #fafafa;
+  --color-dark-text-secondary: #dce3ee;
+  --color-dark-warning: #edb934;
+  --color-dark-error: #8f171b;
+
+  /* Typography */
+  --font-size-logo: 32px;
+  --font-size-h1: 30px;
+  --font-size-h2: 24px;
+  --font-size-h3: 20px;
+  --font-size-h4: 18px;
+  --font-size-h5: 16px;
+  --font-size-base: 14px;
+
+  /* Font */
+  --font-family-heading: "Roboto", system-ui, sans-serif;
+  --font-family-body: "Liter", system-ui, sans-serif;
+
+  /* Border */
+  --radius-card: 24px;
+  --radius-button: 24px;
+
+  /* Spacing  */
+  --spacing-card: 1.5rem;
+
+  /* Accessibility */
+  --text-scale: 1;
+
+  /* Default Light Mode  */
+  --color-primary: var(--color-light-primary);
+  --color-secondary: var(--color-light-secondary);
+  --color-accent: var(--color-light-accent);
+  --color-text: var(--color-light-text);
+  --color-text-secondary: var(--color-light-text-secondary);
+  --color-warning: var(--color-light-warning);
+  --color-error: var(--color-light-error);
+  --heading-color: var(--color-light-accent);
+  --button-delete-bg: var(--color-light-primary);
+}
+
+/* Dark Mode via class toggle - HIGHEST PRIORITY */
+html.dark,
+html.dark * {
+  --color-primary: var(--color-dark-primary) !important;
+  --color-secondary: var(--color-dark-secondary) !important;
+  --color-accent: var(--color-dark-accent) !important;
+  --color-text: var(--color-dark-text) !important;
+  --color-text-secondary: var(--color-dark-text-secondary) !important;
+  --color-warning: var(--color-dark-warning) !important;
+  --color-error: var(--color-dark-error) !important;
+  --heading-color: var(--color-dark-text) !important;
+  --button-delete-bg: var(--color-dark-text) !important;
+}
+
+/* Light Mode via class toggle - explicit override */
+html.light,
+html.light * {
+  --color-primary: var(--color-light-primary) !important;
+  --color-secondary: var(--color-light-secondary) !important;
+  --color-accent: var(--color-light-accent) !important;
+  --color-text: var(--color-light-text) !important;
+  --color-text-secondary: var(--color-light-text-secondary) !important;
+  --color-warning: var(--color-light-warning) !important;
+  --color-error: var(--color-light-error) !important;
+}
+
+/* Text */
+body {
+  font-family: var(--font-family-body);
+  font-size: calc(var(--font-size-base) * var(--text-scale));
+}
+
+p, span, label, input, button, a, li {
+  font-size: calc(1em * var(--text-scale));
+}
+
+/* Headings  */
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-family-heading);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: calc(var(--font-size-h1) * var(--text-scale));
+}
+
+h2 {
+  font-size: calc(var(--font-size-h2) * var(--text-scale));
+}
+
+h3 {
+  font-size: calc(var(--font-size-h3) * var(--text-scale));
+}
+
+h4 {
+  font-size: calc(var(--font-size-h4) * var(--text-scale));
+}
+
+h5 {
+  font-size: calc(var(--font-size-h5) * var(--text-scale));
+}
+
+/* Logo */
+.logo {
+  font-family: var(--font-family-heading);
+  font-size: calc(var(--font-size-logo) * var(--text-scale));
+  font-weight: 700;
+}
